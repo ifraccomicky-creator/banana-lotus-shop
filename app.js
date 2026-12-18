@@ -1,7 +1,7 @@
 const ADMIN_PIN = '1234';
 const STORAGE_KEY = 'banana_lotus_shop_v1';
 const TELEGRAM_KEY = 'banana_lotus_telegram_v1';
-const DEFAULT_TG_TOKEN = '8649625978:AAH0wLJGMFYttdAg3M3fDvYs8VT3AiUL-C0';
+const DEFAULT_TG_TOKEN = '9281149463:AAG4rPPVCew9jkfzW9wggQuLvjDfzPv03eg';
 const DEFAULT_TG_CHAT_ID = '8653565068';
 
 const DEFAULT_BRANDS = [
