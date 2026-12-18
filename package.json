@@ -1,0 +1,9 @@
+{
+  "name": "banana-lotus-shop",
+  "version": "1.0.0",
+  "description": "Banana Lotus Prakhonchai - ระบบเช็คสต็อคและสั่งซื้อสินค้าเรียลไทม์",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
