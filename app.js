@@ -1,6 +1,8 @@
 const ADMIN_PIN = '1234';
 const STORAGE_KEY = 'banana_lotus_shop_v1';
 const TELEGRAM_KEY = 'banana_lotus_telegram_v1';
+const DEFAULT_TG_TOKEN = '8649625978:AAH0wLJGMFYttdAg3M3fDvYs8VT3AiUL-C0';
+const DEFAULT_TG_CHAT_ID = '8653565068';
 
 const DEFAULT_BRANDS = [
   { name: 'Apple', color: '#c026d3' },
@@ -95,11 +97,14 @@ async function syncFromServer() {
 function loadTelegramConfig() {
   try {
     const raw = localStorage.getItem(TELEGRAM_KEY);
-    if (raw) return JSON.parse(raw);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed.token && parsed.chatId) return parsed;
+    }
   } catch (e) {
     console.warn('Failed to load Telegram config:', e);
   }
-  return { token: '', chatId: '' };
+  return { token: DEFAULT_TG_TOKEN, chatId: DEFAULT_TG_CHAT_ID };
 }
 
 function saveTelegramConfig(token, chatId) {
